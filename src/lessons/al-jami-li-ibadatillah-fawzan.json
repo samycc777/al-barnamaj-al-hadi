@@ -1,0 +1,41 @@
+{
+  "chapters": [
+    {
+      "title": "",
+      "lessons": [
+        {
+          "n": 1,
+          "title": "الدرس الأول",
+          "date": "1437/06/26",
+          "audio": "https://pub-04b2ff031f654021aecd7529acd87d9c.r2.dev/al-jami-li-ibadatillah-fawzan/01.mp3",
+          "download": "https://pub-04b2ff031f654021aecd7529acd87d9c.r2.dev/al-jami-li-ibadatillah-fawzan/01.mp3",
+          "size": "5.40 MB"
+        },
+        {
+          "n": 2,
+          "title": "الدرس الثاني",
+          "date": "1437/07/11",
+          "audio": "https://pub-04b2ff031f654021aecd7529acd87d9c.r2.dev/al-jami-li-ibadatillah-fawzan/02.mp3",
+          "download": "https://pub-04b2ff031f654021aecd7529acd87d9c.r2.dev/al-jami-li-ibadatillah-fawzan/02.mp3",
+          "size": "2.75 MB"
+        },
+        {
+          "n": 3,
+          "title": "الدرس الثالث",
+          "date": "1437/07/18",
+          "audio": "https://pub-04b2ff031f654021aecd7529acd87d9c.r2.dev/al-jami-li-ibadatillah-fawzan/03.mp3",
+          "download": "https://pub-04b2ff031f654021aecd7529acd87d9c.r2.dev/al-jami-li-ibadatillah-fawzan/03.mp3",
+          "size": "3.46 MB"
+        },
+        {
+          "n": 4,
+          "title": "الدرس الرابع",
+          "date": "1438/01/02",
+          "audio": "https://pub-04b2ff031f654021aecd7529acd87d9c.r2.dev/al-jami-li-ibadatillah-fawzan/04.mp3",
+          "download": "https://pub-04b2ff031f654021aecd7529acd87d9c.r2.dev/al-jami-li-ibadatillah-fawzan/04.mp3",
+          "size": "4.98 MB"
+        }
+      ]
+    }
+  ]
+}
