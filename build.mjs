@@ -229,6 +229,7 @@ ${PRELOAD}
 <link rel="stylesheet" href="${v('style.css')}">
 <script>${THEME}</script>
 <script src="${v('site.js')}" defer></script>
+<link rel="stylesheet" href="/assets/archive-study.css">
 </head>
 <body>
 <a class="skip" href="#main">تخطي إلى المحتوى</a>
@@ -258,6 +259,7 @@ ${main}
   </div>
 </footer>
 ${extra}
+<script defer src="/assets/archive-study.js"></script>
 </body>
 </html>
 `;
