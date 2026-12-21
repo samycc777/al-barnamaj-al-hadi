@@ -1,9 +1,10 @@
 // Lets the site install as a web app and open pages already visited when
 // offline. Pages and assets come from the network first (so new lessons show
 // at once) and from the cache only when the network fails. A page never
-// visited shows the home page when offline. Audio, the inbox and other sites
+// visited lets the browser show its connection error instead of replacing it
+// with the home page. Audio, the inbox and other sites
 // are left alone. The cache keeps the most recent MAX files.
-const CACHE = 'site-v3';
+const CACHE = 'site-v4';
 const MAX = 300;
 
 self.addEventListener('install', () => self.skipWaiting());
@@ -34,7 +35,6 @@ self.addEventListener('fetch', (e) => {
         return res;
       })
       .catch(async () => (await caches.match(req, { ignoreSearch: true }))
-        || (req.mode === 'navigate' && (await caches.match('/')))
         || Response.error()),
   );
 });
